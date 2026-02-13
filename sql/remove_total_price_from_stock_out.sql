@@ -1,0 +1,2 @@
+ALTER TABLE Stock_Out
+DROP COLUMN TotalPrice;
